@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devis — DM Studio</title>
+  <meta name="description" content="Composez votre devis en ligne avec DM Studio pour vos projets marketing ou développement personnel." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Gauche : Bouton menu 3 lignes + Logo DM STUDIO -->
+      <div class="brand-group">
+        <button
+          type="button"
+          id="menuToggleBtn"
+          class="menu-toggle-btn"
+          aria-label="Ouvrir le menu de tous les services"
+          aria-expanded="false"
+          aria-controls="allServicesDrawer"
+        >
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+
+        <a href="index.html" class="brand-logo" aria-label="Accueil DM Studio">
+          <svg viewBox="0 0 150 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="DM Studio">
+      <text x="2" y="31" font-family="'Cormorant Garamond', Georgia, serif" font-size="34" font-weight="600" fill="#3D2618" letter-spacing="2">D</text>
+      <text x="26" y="38" font-family="'Cormorant Garamond', Georgia, serif" font-size="34" font-weight="600" fill="#734D37" letter-spacing="2">M</text>
+      <line x1="66" y1="12" x2="66" y2="44" stroke="#B5D4EA" stroke-width="1.2"/>
+      <text x="76" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#3D2618" letter-spacing="4.2">STUDIO</text>
+    </svg>
+        </a>
+
+        <!-- Menu déroulant 3 lignes (tous les sous-services, sans flèches) -->
+        <div id="allServicesDrawer" class="all-services-drawer" role="region" aria-label="Tous nos services">
+          <div class="drawer-mobile-pages">
+            <a href="index.html" class="">Home</a>
+            <a href="gestion-marketing.html" class="">Gestion Marketing</a>
+            <a href="developpement-personnel.html" class="">Développement Personnel</a>
+            <a href="nous.html" class="">Nous</a>
+            <a href="devis.html" class="active">Devis</a>
+          </div>
+          <div class="drawer-columns">
+            <div>
+              <a href="gestion-marketing.html" class="drawer-col-title">Gestion Marketing</a>
+              <ul class="drawer-links">
+                <li><a href="gestion-marketing.html#community-manager">Community Manager</a></li>
+                <li><a href="gestion-marketing.html#reseaux-sociaux">Réseaux sociaux</a></li>
+                <li><a href="gestion-marketing.html#creation-contenu">Création de contenu</a></li>
+              </ul>
+            </div>
+            <div>
+              <a href="developpement-personnel.html" class="drawer-col-title">Développement Personnel</a>
+              <ul class="drawer-links">
+                <li><a href="developpement-personnel.html#gestion-patrimoine">Conseil Gestion de Patrimoine</a></li>
+                <li><a href="developpement-personnel.html#seminaire-pro">Séminaire Professionnel</a></li>
+                <li><a href="developpement-personnel.html#coaching-personnel">Coaching Personnel</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation principale Desktop -->
+      <nav class="main-nav" aria-label="Navigation principale">
+        <div class="nav-item">
+          <a href="index.html" class="nav-link">Home</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="gestion-marketing.html" class="nav-link">
+            Gestion Marketing <svg class="chevron" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="gestion-marketing.html#community-manager">Community Manager</a>
+            <a href="gestion-marketing.html#reseaux-sociaux">Réseaux sociaux</a>
+            <a href="gestion-marketing.html#creation-contenu">Création de contenu</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="developpement-personnel.html" class="nav-link">
+            Développement Personnel <svg class="chevron" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="developpement-personnel.html#gestion-patrimoine">Conseil Gestion de Patrimoine</a>
+            <a href="developpement-personnel.html#seminaire-pro">Séminaire Professionnel</a>
+            <a href="developpement-personnel.html#coaching-personnel">Coaching Personnel</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="nous.html" class="nav-link">Nous</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="devis.html" class="nav-link nav-cta active">Devis</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Estimation &amp; Prise de contact</span>
+        <h1>Créer votre devis</h1>
+        <p class="lead">
+          Sélectionnez les services qui vous intéressent pour obtenir une fourchette indicative en temps réel, puis envoyez-nous votre demande en un clic.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container devis-layout">
+        <!-- Formulaire -->
+        <form id="devisForm" class="devis-panel">
+          <h2 class="devis-step-title">1. Choisissez vos services</h2>
+
+          <div class="devis-group-label">Gestion Marketing</div>
+          <div class="service-options-grid">
+            <label class="service-checkbox-card">
+              <input type="checkbox" name="services" value="community-manager" data-label="Community Manager" data-min="450" data-max="900" data-unit="/ mois" />
+              <span>
+                <span class="service-opt-title">Community Manager</span>
+                <span class="service-opt-price">450 € – 900 € / mois</span>
+              </span>
+            </label>
+
+            <label class="service-checkbox-card">
+              <input type="checkbox" name="services" value="reseaux-sociaux" data-label="Réseaux sociaux" data-min="350" data-max="750" data-unit="/ mission" />
+              <span>
+                <span class="service-opt-title">Réseaux sociaux</span>
+                <span class="service-opt-price">350 € – 750 € / mission</span>
+              </span>
+            </label>
+
+            <label class="service-checkbox-card">
+              <input type="checkbox" name="services" value="creation-contenu" data-label="Création de contenu" data-min="500" data-max="1200" data-unit="/ pack" />
+              <span>
+                <span class="service-opt-title">Création de contenu</span>
+                <span class="service-opt-price">500 € – 1 200 € / pack</span>
+              </span>
+            </label>
+          </div>
+
+          <div class="devis-group-label">Développement Personnel</div>
+          <div class="service-options-grid">
+            <label class="service-checkbox-card">
+              <input type="checkbox" name="services" value="gestion-patrimoine" data-label="Conseil Gestion de Patrimoine" data-min="0" data-max="0" data-free="true" />
+              <span>
+                <span class="service-opt-title">Conseil Gestion de Patrimoine</span>
+                <span class="service-opt-price">1er bilan gratuit &amp; confidentiel</span>
+              </span>
+            </label>
+
+            <label class="service-checkbox-card">
+              <input type="checkbox" name="services" value="seminaire-pro" data-label="Séminaire Professionnel" data-min="800" data-max="2000" data-unit="/ session" />
+              <span>
+                <span class="service-opt-title">Séminaire Professionnel</span>
+                <span class="service-opt-price">800 € – 2 000 € / session</span>
+              </span>
+            </label>
+
+            <label class="service-checkbox-card">
+              <input type="checkbox" name="services" value="coaching-personnel" data-label="Coaching Personnel" data-min="90" data-max="150" data-unit="/ séance" />
+              <span>
+                <span class="service-opt-title">Coaching Personnel</span>
+                <span class="service-opt-price">90 € – 150 € / séance</span>
+              </span>
+            </label>
+          </div>
+
+          <div class="form-divider"></div>
+
+          <h2 class="devis-step-title">2. Vos coordonnées</h2>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="clientName">Nom / Entreprise *</label>
+              <input type="text" id="clientName" required placeholder="Ex. Camille Laurent" />
+            </div>
+
+            <div class="form-field">
+              <label for="clientEmail">Adresse e-mail *</label>
+              <input type="email" id="clientEmail" required placeholder="camille@exemple.fr" />
+            </div>
+
+            <div class="form-field">
+              <label for="clientPhone">Téléphone</label>
+              <input type="tel" id="clientPhone" placeholder="06 12 34 56 78" />
+            </div>
+
+            <div class="form-field">
+              <label for="projectHorizon">Horizon souhaité</label>
+              <select id="projectHorizon">
+                <option value="Dès que possible">Dès que possible</option>
+                <option value="Dans le mois">Dans le mois</option>
+                <option value="Dans 2 à 3 mois">Dans 2 à 3 mois</option>
+                <option value="Simple prise d’information">Simple prise d’information</option>
+              </select>
+            </div>
+
+            <div class="form-field full-width">
+              <label for="projectMessage">Parlez-nous de votre projet</label>
+              <textarea id="projectMessage" rows="4" placeholder="Vos objectifs, votre activité ou vos questions..."></textarea>
+            </div>
+          </div>
+
+          <div style="margin-top:26px;">
+            <button type="submit" class="btn btn-primary">Valider et préparer l’envoi</button>
+          </div>
+        </form>
+
+        <!-- Récapitulatif Sticky -->
+        <aside class="summary-card" aria-live="polite">
+          <h3>Votre récapitulatif</h3>
+          <p class="summary-subtitle">Estimation indicative, sans engagement.</p>
+
+          <div id="summaryList" class="summary-list">
+            <p class="summary-empty">Sélectionnez un ou plusieurs services pour afficher votre estimation.</p>
+          </div>
+
+          <div class="summary-total-box">
+            <div class="summary-total-label">Budget indicatif</div>
+            <div id="summaryTotal" class="summary-total-value">Sur mesure</div>
+            <p id="patrimoineNote" class="summary-patrimoine-note">
+              Inclus : premier bilan patrimonial 100 % gratuit et confidentiel.
+            </p>
+          </div>
+
+          <div class="summary-actions">
+            <button type="button" id="copySummaryBtn" class="btn btn-copy-summary">Copier le récapitulatif</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Modale de confirmation -->
+    <div id="devisModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-box">
+        <h3 id="modalTitle">Votre demande est prête</h3>
+        <p>
+          Cliquez ci-dessous pour ouvrir votre messagerie avec votre devis déjà pré-rempli, ou copiez le récapitulatif.
+        </p>
+        <div id="modalPreview" class="modal-preview"></div>
+        <div class="modal-actions">
+          <button type="button" id="closeModalBtn" class="btn btn-outline">Fermer</button>
+          <a id="modalMailtoBtn" href="#" class="btn btn-primary">Envoyer par e-mail</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" aria-label="DM Studio"><svg viewBox="0 0 150 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="DM Studio" style="height:42px;width:auto;">
+      <text x="2" y="31" font-family="'Cormorant Garamond', Georgia, serif" font-size="34" font-weight="600" fill="#F7F3EE" letter-spacing="2">D</text>
+      <text x="26" y="38" font-family="'Cormorant Garamond', Georgia, serif" font-size="34" font-weight="600" fill="#C7E1F2" letter-spacing="2">M</text>
+      <line x1="66" y1="12" x2="66" y2="44" stroke="rgba(199,225,242,0.35)" stroke-width="1.2"/>
+      <text x="76" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#F7F3EE" letter-spacing="4.2">STUDIO</text>
+    </svg></a>
+          <p class="footer-brand-desc">
+            Votre allié à Marseille pour une présence en ligne performante, un accompagnement patrimonial accessible et un développement personnel sur mesure.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gestion-marketing.html">Gestion Marketing</a></li>
+            <li><a href="developpement-personnel.html">Développement Personnel</a></li>
+            <li><a href="nous.html">Nous</a></li>
+            <li><a href="devis.html">Demander un devis</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="gestion-marketing.html#community-manager">Community Manager</a></li>
+            <li><a href="gestion-marketing.html#reseaux-sociaux">Réseaux sociaux</a></li>
+            <li><a href="gestion-marketing.html#creation-contenu">Création de contenu</a></li>
+            <li><a href="developpement-personnel.html#gestion-patrimoine">Gestion de Patrimoine</a></li>
+            <li><a href="developpement-personnel.html#seminaire-pro">Séminaire Professionnel</a></li>
+            <li><a href="developpement-personnel.html#coaching-personnel">Coaching Personnel</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:bonjour@sitevraimentsuper.fr">bonjour@sitevraimentsuper.fr</a></li>
+            <li><a href="tel:+33123456789">01 23 45 67 89</a></li>
+            <li><span>@sitevraimentsuper</span></li>
+            <li><span>Marseille, France</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 DM Studio — Sébastien &amp; Cledna. Tous droits réservés.</span>
+        <span>Marseille · Provence-Alpes-Côte d'Azur</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/devis.js"></script>
+</body>
+</html>
